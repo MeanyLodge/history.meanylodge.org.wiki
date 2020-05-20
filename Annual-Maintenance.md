@@ -12,7 +12,7 @@ This list is a template. At the beginning of each year, we copy it. Make changes
 - [ ] Fire extinguishers - bring to town for annual inspection
 - [ ] mow grass around lodge and on the hill
 - [ ] chip limbs from winter debris and firewood and spread chips on the XC trails
-- [ ] split and stack firewood (early, outdoors, the the summer sun dries it)
+- [ ] split and stack firewood (early, outdoors, so the summer sun dries it)
 - [ ] inspect and refill mouse traps
 - [ ] refill mouse poison dispensers
 - [ ] annual maintenance on Lodge stove
