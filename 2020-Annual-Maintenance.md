@@ -18,6 +18,10 @@
 - [ ] Chip limbs from winter debris and firewood and spread chips on the XC trails
 - [ ] inspect and refill mouse traps
 - [ ] refill mouse poison dispensers
+- Fuel
+    - [ ] purchase diesel fuel
+    - [ ] purchase gasoline
+    - [ ] purchase propane
 
 ### Late Fall
 - [ ] Rope tow pulleys - grease all 3 of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
