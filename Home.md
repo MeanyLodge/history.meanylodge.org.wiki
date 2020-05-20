@@ -6,4 +6,4 @@ A wiki complement to the [meanylodge.github.io](https://meanylodge.github.io) we
 - [template](Annual-Maintenance)
 
 ### Mushroom Weekend
-- [template](Mushroom Weekend)
+- [template](Mushroom-Weekend)
