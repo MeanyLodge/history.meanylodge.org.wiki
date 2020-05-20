@@ -36,6 +36,8 @@
 - [ ] build a glove/mitten drying rack
 - [ ] mark trees along driveway we intend to remove. Get Mary to approve.
     - [ ] fell trees according to plan
+    - [ ] some fine day, get bulldozer to widen driveway so we can...
+    - [ ] erect a retaining wall along uphill side of driveway
 
 ### Maud de Bel
 - Paint exterior of buildings
