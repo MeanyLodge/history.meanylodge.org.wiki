@@ -51,6 +51,7 @@
 ### Matt Simerson
 - [x] Fix water leak in wood room roof
 - [x] Build [Pump House](https://meanylodge.github.io/Pump-House)
+- [x] Install cedar siding on lodge addition
 
 ### Maud de Bel
 - Paint exterior of buildings
