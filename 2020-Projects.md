@@ -40,8 +40,7 @@
 ### Maud de Bel
 - Paint exterior of buildings
     - [ ] Mach tow hut
-    - [ ] Zoo
-    - [ ] Lodge
+    - [ ] Lodge (top)
 
 ### Shawn Bertagnole
 - [ ] seal the washroom countertop
