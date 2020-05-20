@@ -14,6 +14,13 @@
 
 #### Michael Moreland
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing if similar diameter
+- [ ] Shipping containers for storage
+    - [ ] dig out trench for footings
+    - [ ] complete foundation work
+    - [ ] purchase container and get delivered
+- Ski Hill
+    - [ ] Finish digging upper trench for comms & power
+    - [ ] Install all needed conduit
 
 #### Rick Ingham
 - [ ] Moose - replace plywood bed
@@ -31,8 +38,6 @@
 - [ ] Paint and install 4 x 8 plywood sign by Turtle Tow
 - Ski Hill
     - [ ] Need new required safety signs
-    - [ ] Finish digging upper trench for comms & power
-    - [ ] Install all needed conduit
 - Dam
     - [ ] Water pipe inside dam failing, needs attention
     - [ ] consider adding mill pond liner to allow easier cleaning
@@ -53,7 +58,7 @@
     - [ ] some fine day, get bulldozer to widen driveway so we can...
     - [ ] erect a retaining wall along uphill side of driveway
 - [ ] recover wood used in construction of snow bridge at skiers pickup
-- [ ] 
+
 
 #### Maud de Bel
 - Paint exterior of buildings
