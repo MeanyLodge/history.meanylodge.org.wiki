@@ -27,10 +27,11 @@
 
 #### Norm Vigus
 - [ ] Mach Tow Routing Jigs labelling currently stored loose in Tow Hut Attic, attach proper (metal or laminated) labels to jigs so future Meanities know WTF they are looking at
-- Super Worm & Turtle Bull & Idler wheels
-    - [ ] Super Worm wheel got split - needs re-gluing.
-    - [ ] Add 'Benite' to both systems as per Mach to improve snow & ice shedding
 - [ ] Replace Worm tow Bull and Idler wheels, Tacoma Steel quote $300
+
+#### Nigel Steere
+- [ ] Super Worm & Turtle Bull & Idler wheels
+- [ ] Super Worm wheel got split - needs re-gluing.
 
 #### Jim Fahey
 - [ ] Quarter Pole, replace, fabricate the missing broken off tie off metal hooks for rope
