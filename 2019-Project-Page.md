@@ -11,10 +11,12 @@
 #### Patti Polinsky
 - [ ] Replace small window on stairs going up to cut down the cold air from around the window
 - [ ] insulate wood shed Can not use styrofoam or batting because of hornets
-- [ ] Reduce the wine rack under the beverage center to allow larger base wine glasses to be stored here
+- [x] Reduce the wine rack under the beverage center to allow larger base wine glasses to be stored here
 
 ### Rick Ingham
-- [ ] Moose - accelerator cable & pressure relief valve
+- Moose
+    - [x] accelerator cable
+    - x pressure relief valve (drop)
 
 ### Norm Vigus
 - [ ] Mach Tow Routing Jigs labelling currently stored loose in Tow Hut Attic, attach proper (metal or laminated) labels to jigs so future Meanities know WTF they are looking at
@@ -23,7 +25,7 @@
     - [ ] Add 'Benite' to both systems as per Mach to improve snow & ice shedding
 
 ### Jim Fahey
-- [ ] Quarter Pole, replace, fabericate the missing broken off tie off metal hooks for rope
+- [ ] Quarter Pole, replace, fabricate the missing broken off tie off metal hooks for rope
 - [ ] Quarter Pole and Mid Tower, inspect and replace pullies, they are 20 years old
 - [ ] Paint and install 4 x 8 plywood sign by Turtle Tow
 - Ski Hill
@@ -40,7 +42,7 @@
 - [ ] Kitchen, fix faucet by window
 - [ ] Design and install new propane powered generator for lodge
 
-### Hope Maltz & ???
+### Hope & Maud & ?
 - Emergency Clothes
     - [x] Finish supplies list
     - [x] Place in bins for storage
@@ -55,6 +57,9 @@
     - [ ] Zoo
     - [ ] Lodge
 
+### Shawn Bertagnole
+- [ ] seal the washroom countertop
+- [ ] backspash for the washroom counter
 
 ### Dave Claar
 - [ ] Brush 420 Rd, clean ditches, fill potholes
