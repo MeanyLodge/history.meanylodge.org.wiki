@@ -42,7 +42,7 @@ This list is a template. At the beginning of each year, we copy it. Make changes
 - [ ] Hang Mach’s third extra rope hook at ¾ point in the trees
 - [ ] Hang Mach rope at top of hill at the safety gate
 - [ ] Tie up all three safety gate chains to tow rope to prevent them from becoming buried under several feet of -snow until we open Christmas Week.
-- [ ] Clean and make read for winter:
+- [ ] Clean and make ready for winter:
     - [ ] Cat House
     - [ ] Zoo
     - [ ] Basement
