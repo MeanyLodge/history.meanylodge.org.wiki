@@ -1,8 +1,5 @@
 ### Sponsor, Description
 
-#### Shawn Bertagnole
-- [ ] New furnace requires multi-year seasoned wood, build new drying shed for 2yrs of wood
-
 #### Michael Moreland
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing if similar diameter
 
@@ -36,6 +33,7 @@
 ### Matt Simerson
 - [ ] Replace small window on stairs going up to cut down the cold air from around the window
 - [ ] insulate wood shed Can not use styrofoam or batting because of hornets
+- [ ] build a glove/mitten drying rack
 
 ### Maud de Bel
 - Paint exterior of buildings
@@ -51,3 +49,6 @@
 - [ ] Mark trees on XC trails for removal, Remove if time permits
 - [ ] Install new culverts on Nickies to improve drainage
 - [ ] Work with Mike L on zoo Addition. draw plans, prepare site, pour footings, build outer walls and roof.
+
+#### Shawn Bertagnole
+- [ ] New furnace requires multi-year seasoned wood, build new drying shed for 2yrs of wood
