@@ -30,3 +30,17 @@ This list is a template. At the beginning of each year, we copy it. Make changes
 - [ ] Clean and empty the [Zoo](https://meanylodge.github.io/Zoo)
 - [ ] Set up plywood tables atop sawhorses, as many as we can find
 - [ ] Clean the [Lodge](https://meanylodge.github.io/Lodge)
+
+### Last work party
+- [ ] Hang all three ropes high tied off within hooks to prevent blowing out of hooks until we open this winter
+- [ ] Hang Mach’s third extra rope hook at ¾ point in the trees
+- [ ] Hang Mach rope at top of hill at the safety gate
+- [ ] Tie up all three safety gate chains to tow rope to prevent them from becoming buried under several feet of -snow until we open Christmas Week.
+- [ ] Clean and make read for winter:
+    - [ ] Cat House
+    - [ ] Zoo
+    - [ ] Basement
+    - [ ] Propane hut
+    - [ ] Tow Hut
+- [ ] Change Water Filters, ask Phil
+- [ ] Drain and run empty gas pole saws
