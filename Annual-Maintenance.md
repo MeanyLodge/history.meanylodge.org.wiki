@@ -13,7 +13,6 @@ This list is a template. At the beginning of each year, we copy it. Only make ch
 - Water Bars - repair and trench out all existing water bars
     - [ ] on the 420 road
     - [ ] on lodge property
-- [ ] Snowmobiles - At each work party, idle the engines for a few minutes to charge the batteries.
 - [ ] Mow grass around lodge and on the hill
 - [ ] Chip limbs from winter debris and firewood and spread chips on the XC trails
 - [ ] inspect and refill mouse traps
@@ -25,6 +24,7 @@ This list is a template. At the beginning of each year, we copy it. Only make ch
 - Snow Machines
     - [ ] oil and grease
     - [ ] service
+    - [ ] at each work party, idle the snowmobile engines for a few minutes to charge the batteries.
 
 ### Late Fall
 - Rope Tows (all 3)
