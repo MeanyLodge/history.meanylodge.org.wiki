@@ -1,0 +1,19 @@
+- [ ] Fire exit signs - replace batteries. Change north batteries on even years, south on odd years.
+- [ ] Snowmobiles - At each work party, idle the engines for a few minutes to charge the batteries.
+- Generators
+    - [ ] Test both - run under load
+    - [ ] Gas cans: fill and place in generator hut for ready use during winter.
+- [ ] Rope tow pulleys - grease all three of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
+- [ ] Smoke and carbon monoxide detectors - change batteries and test 
+- [ ] Water Bars - repair and trench out all existing water bars on the 420 road and on lodge property
+- [x] Dam - clean out
+- [ ] Fire extinguishers - bring to town for annual inspection
+- [ ] Mow grass around lodge and on the hill
+- Firewood
+    - early summer: split and stack outdoors, so the summer sun dries it
+    - late summer/fall: move wood into the wood shed
+- [ ] Chip limbs from winter debris and firewood and spread chips on the XC trails
+- [ ] inspect and refill mouse traps
+- [ ] refill mouse poison dispensers
+- [ ] kitchen stove: annual maintenance
+- [ ] wood stove: sweep the chimney
