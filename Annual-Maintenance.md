@@ -5,8 +5,8 @@ This list is a template. At the beginning of each year, we copy it. Make changes
 - Generators
     - [ ] Test both - run under load
     - [ ] Gas cans: fill and place in generator hut for ready use during winter.
-- [ ] Grease all pulleys on all three rope tows
-- [ ] Change batteries and test smoke and carbon monoxide detectors
+- [ ] Rope tow pulleys - grease all three of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
+- [ ] smoke and carbon monoxide detectors - change batteries and test 
 - [ ] Water Bars - repair and trench out all existing water bars on the 420 road and on lodge property
 - [ ] Dam - clean out
 - [ ] Fire extinguishers - bring to town for annual inspection
