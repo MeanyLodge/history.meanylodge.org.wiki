@@ -6,7 +6,7 @@
 - [ ] Rope tow pulleys - grease all three of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
 - [ ] Smoke and carbon monoxide detectors - change batteries and test 
 - [ ] Water Bars - repair and trench out all existing water bars on the 420 road and on lodge property
-- [x] Dam - clean out
+- [x] Dam - clean out (May 16, 2020, led by Michael Moreland)
 - [ ] Fire extinguishers - bring to town for annual inspection
 - [ ] Mow grass around lodge and on the hill
 - Firewood
