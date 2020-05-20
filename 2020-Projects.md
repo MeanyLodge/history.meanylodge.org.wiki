@@ -81,5 +81,5 @@
 - [ ] Wash through at Skiers Pick-up, there is a culvert ~25-50ft from the washout (towards I-90) that probably needs to be cleaned out (UPDATE: culvert has some sediment, could use cleaning, but bigger problem is that its uphill from the 2-track that water was flowing down this winter. Regrading of that 2-track is needed)
 - [ ] Refinish the kitchen floor
 
-#### Bev
+#### Beverly Setzer
 - [ ] Generator Hut needs shoring up, rotten support beam.
