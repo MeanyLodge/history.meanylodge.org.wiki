@@ -6,10 +6,6 @@
 #### Michael Moreland
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing if similar diameter
 
-#### Patti Polinsky
-- [ ] Replace small window on stairs going up to cut down the cold air from around the window
-- [ ] insulate wood shed Can not use styrofoam or batting because of hornets
-
 ### Rick Ingham
 - [ ] Moose - replace plywood bed
 
@@ -38,6 +34,8 @@
 - [ ] Design and install new propane powered generator for lodge
 
 ### Matt Simerson
+- [ ] Replace small window on stairs going up to cut down the cold air from around the window
+- [ ] insulate wood shed Can not use styrofoam or batting because of hornets
 
 ### Maud de Bel
 - Paint exterior of buildings
