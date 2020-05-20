@@ -7,5 +7,12 @@ This list is a template. At the beginning of each year, we copy it. Make changes
     - [ ] Gas cans: fill and place in generator hut for ready use during winter.
 - [ ] Grease all pulleys on all three rope tows
 - [ ] Change batteries and test smoke and carbon monoxide detectors
-
 - [ ] Water Bars - repair and trench out all existing water bars on the 420 road and on lodge property
+- [ ] Dam - clean out
+- [ ] Fire extinguishers - bring to town for annual inspection
+- [ ] mow grass around lodge and on the hill
+- [ ] chip limbs from winter debris and firewood and spread chips on the XC trails
+- [ ] split and stack firewood (early, outdoors, the the summer sun dries it)
+- [ ] inspect and refill mouse traps
+- [ ] refill mouse poison dispensers
+- [ ] annual maintenance on Lodge stove
