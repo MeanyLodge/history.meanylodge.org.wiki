@@ -9,9 +9,7 @@ This list is a template. At the beginning of each year, we copy it. Make changes
 - [ ] Fire extinguishers - bring to town for annual inspection
 - [ ] Kitchen stove: annual maintenance
 - [ ] Wood stove: sweep the chimney
-- Generators
-    - [ ] Test both - run under load
-    - [ ] Gas cans: fill and place in generator hut for ready use during winter.
+- [ ] Generators - test both - run under load
 - Water Bars - repair and trench out all existing water bars
     - [ ] on the 420 road
     - [ ] on lodge property
@@ -25,6 +23,8 @@ This list is a template. At the beginning of each year, we copy it. Make changes
 ### Late Fall
 - [ ] Rope tow pulleys - grease all 3 of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
 - [ ] Firewood - move seasoned wood into the wood shed
+- [ ] Generator gas cans: fill and place in generator hut for ready use during winter.
+
 
 ### Prior to Mushroom weekend
 - [ ] Clean and empty the [Zoo](https://meanylodge.github.io/Zoo)
