@@ -22,6 +22,9 @@
     - [ ] purchase diesel fuel
     - [ ] purchase gasoline
     - [ ] purchase propane
+- Snow Machines
+    - [ ] oil and grease
+    - [ ] service
 
 ### Late Fall
 - [ ] Rope tow pulleys - grease all 3 of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
