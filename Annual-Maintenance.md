@@ -15,4 +15,5 @@ This list is a template. At the beginning of each year, we copy it. Make changes
 - [ ] split and stack firewood (early, outdoors, so the summer sun dries it)
 - [ ] inspect and refill mouse traps
 - [ ] refill mouse poison dispensers
-- [ ] annual maintenance on Lodge stove
+- [ ] kitchen stove: annual maintenance
+- [ ] wood stove: sweep the chimney
