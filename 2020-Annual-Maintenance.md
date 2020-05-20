@@ -12,7 +12,6 @@
 - Water Bars - repair and trench out all existing water bars
     - [ ] on the 420 road
     - [ ] on lodge property
-- [ ] Dam - clean out
 - [ ] Snowmobiles - At each work party, idle the engines for a few minutes to charge the batteries.
 - [ ] Mow grass around lodge and on the hill
 - [ ] Chip limbs from winter debris and firewood and spread chips on the XC trails
@@ -27,7 +26,9 @@
     - [ ] service
 
 ### Late Fall
-- [ ] Rope tow pulleys - grease all 3 of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
+- Rope Tows (all 3)
+    - [ ] pulleys - grease all 3 of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
+    - [ ] Add 'Benite' to wheels to improve snow & ice shedding. Needs coordination to take the ropes off their respective pulleys/wheels.
 - [ ] Firewood - move seasoned wood into the wood shed
 - [ ] Generator gas cans: fill and place in generator hut for ready use during winter.
 
@@ -48,5 +49,7 @@
     - [ ] Basement
     - [ ] Propane hut
     - [ ] Tow Hut
-- [ ] Change Water Filters, ask Phil
+- Water System
+    - [ ] Dam - clean out
+    - [ ] Change water filters, ask Phil
 - [ ] Drain and run empty gas pole saws
