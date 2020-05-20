@@ -1,4 +1,4 @@
-This list is a template. At the beginning of each year, we copy it. Make changes here to affect the checklist in future years.
+This list is a template. At the beginning of each year, we copy it. Only make changes here to affect future checklists.
 
 ### Early Summer
 - [ ] Firewood - split and stack outdoors, so the summer sun seasons it
