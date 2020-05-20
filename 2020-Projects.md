@@ -34,6 +34,8 @@
 - [ ] Replace small window on stairs going up to cut down the cold air from around the window
 - [ ] insulate wood shed Can not use styrofoam or batting because of hornets
 - [ ] build a glove/mitten drying rack
+- [ ] mark trees along driveway we intend to remove. Get Mary to approve.
+    - [ ] fell trees according to plan
 
 ### Maud de Bel
 - Paint exterior of buildings
