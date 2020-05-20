@@ -38,15 +38,15 @@ This list is a template. At the beginning of each year, we copy it. Make changes
 - [ ] Clean the [Lodge](https://meanylodge.github.io/Lodge)
 
 ### Last work party
-- [ ] Hang all three ropes high tied off within hooks to prevent blowing out of hooks until we open this winter
+- [ ] Hang all three ropes high, tied off with hooks to prevent blowing out of hooks until winter opening
 - [ ] Hang Mach’s third extra rope hook at ¾ point in the trees
 - [ ] Hang Mach rope at top of hill at the safety gate
-- [ ] Tie up all three safety gate chains to tow rope to prevent them from becoming buried under several feet of -snow until we open Christmas Week.
+- [ ] Tie up all three safety gate chains to tow rope to prevent them from becoming buried under several feet of snow when we open Christmas Week.
 - [ ] Clean and make ready for winter:
     - [ ] Cat House
     - [ ] Zoo
     - [ ] Basement
     - [ ] Propane hut
     - [ ] Tow Hut
-- [ ] Change Water Filters, ask Phil
+- [ ] Change water filters, ask Phil
 - [ ] Drain and run empty gas pole saws
