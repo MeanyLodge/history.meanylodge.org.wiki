@@ -28,7 +28,7 @@ This list is a template. At the beginning of each year, we copy it. Only make ch
 
 ### Late Fall
 - Rope Tows (all 3)
-    - [ ] pulleys - grease all 3 of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
+    - [ ] pulleys - grease all of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
     - [ ] Add 'Benite' to wheels to improve snow & ice shedding. Needs coordination to take the ropes off their respective pulleys/wheels.
 - [ ] Firewood - move seasoned wood into the wood shed
 - [ ] Generator gas cans: fill and place in generator hut for ready use during winter.
