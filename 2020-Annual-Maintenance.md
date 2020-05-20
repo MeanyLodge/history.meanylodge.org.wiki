@@ -4,7 +4,7 @@
 
 ### Summer / Fall
 - [ ] Fire exit signs - replace batteries. Change north batteries on even years, south on odd years.
-- [ ] Smoke and carbon monoxide detectors - change batteries and test 
+- [ ] Smoke and carbon monoxide detectors - change batteries and test
 - [ ] Fire extinguishers - bring to town for annual inspection
 - [ ] Kitchen stove: annual maintenance
 - [ ] Wood stove: sweep the chimney
@@ -31,6 +31,9 @@
     - [ ] Add 'Benite' to wheels to improve snow & ice shedding. Needs coordination to take the ropes off their respective pulleys/wheels.
 - [ ] Firewood - move seasoned wood into the wood shed
 - [ ] Generator gas cans: fill and place in generator hut for ready use during winter.
+- Water System
+    - [ ] Dam - clean out
+    - [ ] Change water filters, ask Phil
 
 
 ### Prior to Mushroom weekend
@@ -39,17 +42,14 @@
 - [ ] Clean the [Lodge](https://meanylodge.github.io/Lodge)
 
 ### Last work party
-- [ ] Hang all three ropes high tied off within hooks to prevent blowing out of hooks until we open this winter
+- [ ] Hang all three ropes high, tied off with hooks to prevent blowing out of hooks
 - [ ] Hang Mach’s third extra rope hook at ¾ point in the trees
 - [ ] Hang Mach rope at top of hill at the safety gate
-- [ ] Tie up all three safety gate chains to tow rope to prevent them from becoming buried under several feet of -snow until we open Christmas Week.
-- [ ] Clean and make read for winter:
+- [ ] Tie up all three safety gate chains to tow rope to prevent them from becoming buried under several feet of snow
+- [ ] Clean and make ready for winter:
     - [ ] Cat House
     - [ ] Zoo
     - [ ] Basement
     - [ ] Propane hut
     - [ ] Tow Hut
-- Water System
-    - [ ] Dam - clean out
-    - [ ] Change water filters, ask Phil
 - [ ] Drain and run empty gas pole saws
