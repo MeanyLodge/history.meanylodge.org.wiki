@@ -25,7 +25,9 @@ This list is a template. At the beginning of each year, we copy it. Make changes
     - [ ] purchase propane
 
 ### Late Fall
-- [ ] Rope tow pulleys - grease all 3 of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
+- Rope Tows (all 3)
+    - [ ] pulleys - grease all 3 of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
+    - [ ] Add 'Benite' to wheels to improve snow & ice shedding
 - [ ] Firewood - move seasoned wood into the wood shed
 - [ ] Generator gas cans: fill and place in generator hut for ready use during winter.
 
